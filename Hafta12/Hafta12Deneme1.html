@@ -1,0 +1,38 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>Untitled Document</title>
+	<style type="text/css">
+		.kutu{
+			width: 200px;
+			height: 200px;
+			background: skyblue;
+			top: 50%;
+			left: 50%;
+			position: absolute;
+			margin-left: -100px;
+			margin-top: -100px;
+			/*transition-property: all;
+    		transition-duration: 3s;
+    		transition-timing-function: ease;*/
+			transition:3s all ease;
+		}
+		.kutu:hover
+		{
+			background: violet;
+			/*transform: translate(300px,300px);*/
+			/*transform: scale(2.5,.5);*/
+			/*transform: rotate(45deg);*/
+			/*transform: skew(45deg);*/
+			/*transform: translate(300px) rotate(360deg) scale(.5);*/
+			transform: rotate(360deg) translate(300px) scale(.5);
+		}
+	</style>
+	
+	</head>
+
+<body>
+	<div class="kutu"></div>
+</body>
+</html>

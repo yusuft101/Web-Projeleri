@@ -1,0 +1,10 @@
+Yapýsý : box-sizing: (deðer) Aldýðý Deðerler : content-box | border-box
+Baþlangýç deðeri: content-box
+Uygulanabilen elementler: Tüm Elemanlara
+Kalýtsallýk: Yok
+
+box-sizing özelliði bize kutunun geniþliðinin border ve padding deðerlerinin içerip içermemesi 
+gerektiðini tanýmlama imkaný saðlýyor. Ýki adet deðeri var
+
+content-box: Normal kabul halidir. Geniþlik veya yükseklik deðeri içerik alanýný içerir; border ve padding deðerlerini içermez.
+border-box: IE kutu kabulü diyede adlandýrabileceðimiz deðer. Geniþlik veya yükseklik deðeri padding ve border deðerlerinide içerir.

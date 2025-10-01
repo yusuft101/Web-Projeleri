@@ -1,0 +1,118 @@
+@charset "utf-8";
+/* CSS Document */
+body{
+	background: #838181;
+}
+#container{
+	width: 980px;
+	height: auto;
+	margin-left: auto;
+	margin-right: auto;
+	border: 1px solid black;
+	background: white;
+}
+#header{
+	width: 970px;
+	height: 180px;
+	margin-left: auto;
+	margin-right: auto;
+	margin-top: 5px;
+	border: 1px solid #000;
+}
+#logo{
+	width: 180px;
+	height: 180px;
+	background: url("../images/indir.jpeg");
+	background-size: cover;
+	border: 1px solid darkblue;
+	border-radius: 90px;
+	float: left;
+}
+#nav{
+	width: 770px;
+	height: 60px;
+	background: skyblue;
+	float: left;
+	margin-top: 60px;
+	margin-left: 18px;
+}
+#nav ul{
+	margin: 0;
+	padding: 0;
+	list-style: none;
+}
+#nav ul li a{
+	width: 108px;
+	height: 60px;
+	float: left;
+	border: 1px solid black;
+	text-decoration: none;
+	color: red;
+	font-size: 18px;
+	font-style: italic;
+	font-weight: bold;
+	text-align: center;
+	line-height: 60px;
+}
+#nav ul li a:hover{
+	background: black;
+	color: skyblue;
+}
+#clear-header{
+	clear: both;
+}
+#genel_content{
+	width: 970px;
+	height: 500px;
+	margin-top: 10px;
+	margin-left: auto;
+	margin-right: auto;
+	border: 1px solid black;
+}
+#content{
+	width: 740px;
+	height: 500px;
+	border: 1px solid black;
+	float: left;
+}
+#aside{
+	width: 221px;
+	height: 500px;
+	border: 1px solid black;
+	float: left;
+	margin-left: 5px;
+}
+#content-clear{
+	clear: both;
+}
+#footer{
+	width: 970px;
+	height: 180px;
+	margin-left: auto;
+	margin-right: auto;
+	margin-bottom: 5px;
+	margin-top: 10px;
+	border: 1px solid black;
+}
+#footer1{
+	width: 315px;
+	height: 178px;
+	border: 1px solid black;
+	margin-left: 5px;
+	float: left;
+}
+#footer2{
+	width: 315px;
+	height: 178px;
+	border: 1px solid black;
+	margin-left: 5px;
+	float: left;
+}
+#footer3{
+	width: 315px;
+	height: 178px;
+	border: 1px solid black;
+	margin-left: 5px;
+	margin-right: 5px;
+	float: left;
+}

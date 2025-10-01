@@ -1,0 +1,23 @@
+Viewport Width (vw)
+vw birimi, yataydaki ekran boyutunun 100/1'ine denk gelen bir ölçü birimi.
+
+div { width: 2vw; }
+Ekran çözünürlüðümüzün 1280x800 olduðunu düþünürsek;
+2x1280/100 = 25,6px boyutunda katman elde ediyoruz.
+
+div { width: 100vw; height: 100vw; }
+Yine ayný ekranda 1280x1280px’lik kare bir boyut elde ediyoruz.
+
+Viewport Height (vh)
+vh ise ekran yüksekliðinin 100/1'lik bir bölümüne denk geliyor.
+
+div { max-height: 50vh; }
+Bu örneðimiz ise katman boyutu maximum yarým ekran yüksekliðinde olacak.
+
+Viewport Minimum (vmin)
+Ekranýn kýsa olan kýsmýnýn 100/1'lik büyüklüðüne denk geliyor. 1280x800 çözünürlükteki ekranýmýzý düþünürsek; 1vh boyutuna eþit oluyor.
+
+Dikey oryantasyondaki bir telefon için düþünürsek baz boyut geniþlik oluyor. Þöyle ki 640x1136 (iphone) boyutu için; 1 vmin = 1x640/100 = 6,4px = 1vw oluyor.
+
+Viewport Maximum (vmax)
+vmin’in tam tersi olarak, geniþ olan hangi uzunluk ise onun 100/1'ine eþit oluyor. Þöyle ki 1280x800 çözünürlükteki ekranda 1vw,640x1136 ekranýmýzda da 1vh oluyor.

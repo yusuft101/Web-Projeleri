@@ -1,0 +1,54 @@
+@charset "utf-8";
+/* CSS Document */
+
+body{
+	margin: 0;
+	padding: 0;
+}
+.container{
+	background: url("../images/image.jpg");
+	background-size: cover;
+	height: 100vh;
+	width: 100%;
+	position: relative;
+	overflow: hidden;
+}
+.container img{
+	width: 100%;
+}
+.container .cloud1{
+	position: absolute;
+	top: 60px;
+	animation:animate1 30s infinite linear;
+}
+.container .cloud2{
+	position: absolute;
+	top: -50px;
+	animation:animate2 45s infinite linear;
+}
+.container .cloud3{
+	position: absolute;
+	top: 0;
+	animation:animate3 15s infinite linear;
+}
+.container .cloud4{
+	position: absolute;
+	top: 0;
+	animation:animate4 60s infinite linear;
+}
+@keyframes animate1{
+	0%{transform: translateX(-100%);}
+	100%{transform: translateX(100%);}
+}
+@keyframes animate2{
+	0%{transform: translateX(-100%);}
+	100%{transform: translateX(100%);}
+}
+@keyframes animate3{
+	0%{transform: translateX(-100%);}
+	100%{transform: translateX(100%);}
+}
+@keyframes animate4{
+	0%{transform: translateX(-100%);}
+	100%{transform: translateX(100%);}
+}

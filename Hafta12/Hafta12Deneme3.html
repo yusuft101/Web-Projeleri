@@ -1,0 +1,36 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>Untitled Document</title>
+	<style type="text/css">
+		.top1{
+			width: 100px;
+			height: 100px;
+			border: 1px solid darkblue;
+			border-radius: 50px;
+			background: darkblue;
+			top: 50%;
+			left: 50%;
+			position: absolute;
+			margin-left: -50px;
+			margin-top: -50px;
+			animation-name: zipla1;
+			animation-duration: 9s;
+			animation-iteration-count: infinite;
+			animation-timing-function: ease-in-out;
+		}
+		@keyframes zipla1{
+			0%{transform: translate(300px,300px) rotate(360deg);}
+			25%{transform: translate(-300px,300px) rotate(360deg);}
+			50%{transform: translate(300px,-300px) rotate(360deg);}
+			75%{transform: translate(-300px,-300px) rotate(360deg)}
+			100%{transform: translate(300px,300px) rotate(360deg);}
+		}
+	</style>	
+</head>
+
+<body>
+	<div class="top1"></div>
+</body>
+</html>
